@@ -3,7 +3,7 @@ module github.com/openstack-k8s-operators/openstack-operator
 go 1.26.10
 
 require (
-	github.com/cert-manager/cert-manager v1.18.6
+	github.com/cert-manager/cert-manager v1.20.4
 	github.com/go-logr/logr v1.4.4
 	github.com/go-playground/validator/v10 v10.30.3
 	github.com/google/uuid v1.6.0
@@ -12,43 +12,43 @@ require (
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openshift/api v3.9.0+incompatible
-	github.com/openstack-k8s-operators/barbican-operator/api v0.6.1-0.20261128071734-858234fdb6a8
-	github.com/openstack-k8s-operators/cinder-operator/api v0.6.1-0.20261128165452-1d9e4f072f37
-	github.com/openstack-k8s-operators/designate-operator/api v0.6.1-0.20261128054333-e9fcbacdb27f
-	github.com/openstack-k8s-operators/glance-operator/api v0.6.1-0.20261128071733-faf1ec480a8c
-	github.com/openstack-k8s-operators/heat-operator/api v0.6.1-0.20261128054332-043b8376d8ca
-	github.com/openstack-k8s-operators/horizon-operator/api v0.6.1-0.20261130100359-c1e3472f84e0
-	github.com/openstack-k8s-operators/infra-operator/apis v0.6.1-0.20261202093838-3351bb3e0c38
-	github.com/openstack-k8s-operators/ironic-operator/api v0.6.1-0.20261202025103-ca61a5d02fcc
-	github.com/openstack-k8s-operators/keystone-operator/api v0.6.1-0.20261128071349-6a444f3c3061
+	github.com/openstack-k8s-operators/barbican-operator/api v0.0.0-20261204124716-bee82813bd2a
+	github.com/openstack-k8s-operators/cinder-operator/api v0.0.0-20261204124711-7203ab9d02f7
+	github.com/openstack-k8s-operators/designate-operator/api v0.0.0-20261204124746-c01e107671f6
+	github.com/openstack-k8s-operators/glance-operator/api v0.0.0-20261204124716-1c27f3094088
+	github.com/openstack-k8s-operators/heat-operator/api v0.0.0-20261204124716-118d8e3af36f
+	github.com/openstack-k8s-operators/horizon-operator/api v0.0.0-20261204124719-1f7a7f636d1b
+	github.com/openstack-k8s-operators/infra-operator/apis v0.6.1-0.20261127104837-231af4a2a64a
+	github.com/openstack-k8s-operators/ironic-operator/api v0.0.0-20261204124752-3fa9b099d06b
+	github.com/openstack-k8s-operators/keystone-operator/api v0.0.0-20261204125115-5e0644f44aca
 	github.com/openstack-k8s-operators/lib-common/modules/ansible v0.6.1-0.20261128200849-5d97c509439b
 	github.com/openstack-k8s-operators/lib-common/modules/certmanager v0.6.1-0.20261128200849-5d97c509439b
 	github.com/openstack-k8s-operators/lib-common/modules/common v0.6.1-0.20261128200849-5d97c509439b
 	github.com/openstack-k8s-operators/lib-common/modules/storage v0.6.1-0.20261128200849-5d97c509439b
 	github.com/openstack-k8s-operators/lib-common/modules/test v0.6.1-0.20261128200849-5d97c509439b
 	github.com/openstack-k8s-operators/lib-common/modules/users v0.0.0-20261128200849-5d97c509439b
-	github.com/openstack-k8s-operators/manila-operator/api v0.6.1-0.20261202100433-8f0f332d9233
-	github.com/openstack-k8s-operators/mariadb-operator/api v0.6.1-0.20261130184630-dddb2479f49c
-	github.com/openstack-k8s-operators/neutron-operator/api v0.6.1-0.20261130164311-677a49998ff6
-	github.com/openstack-k8s-operators/nova-operator/api v0.6.1-0.20261201102724-c17b061ba139
-	github.com/openstack-k8s-operators/octavia-operator/api v0.6.1-0.20261128071348-20a1c19b8dc1
-	github.com/openstack-k8s-operators/openstack-baremetal-operator/api v0.6.1-0.20261128104256-00542313c6f9
+	github.com/openstack-k8s-operators/manila-operator/api v0.0.0-20261204124752-085b4c89f562
+	github.com/openstack-k8s-operators/mariadb-operator/api v0.0.0-20261204125559-1dd469d7bb53
+	github.com/openstack-k8s-operators/neutron-operator/api v0.0.0-20261204124752-f0ed384697ba
+	github.com/openstack-k8s-operators/nova-operator/api v0.0.0-20261204124713-9d8949dd52cf
+	github.com/openstack-k8s-operators/octavia-operator/api v0.0.0-20261204124755-2c38c62090be
+	github.com/openstack-k8s-operators/openstack-baremetal-operator/api v0.0.0-20261204124912-f2660d6241cf
 	github.com/openstack-k8s-operators/openstack-operator/api v0.0.0-00010101000000-000000000000
-	github.com/openstack-k8s-operators/ovn-operator/api v0.6.1-0.20261128104256-2d3623331a0e
-	github.com/openstack-k8s-operators/swift-operator/api v0.6.1-0.20261128075359-fe292b58a9fe
-	github.com/openstack-k8s-operators/telemetry-operator/api v0.6.1-0.20261201213917-771634f74593
-	github.com/openstack-k8s-operators/test-operator/api v0.6.1-0.20261127085402-194f82d12e5b
-	github.com/openstack-k8s-operators/watcher-operator/api v0.6.1-0.20261201103222-72d22993f604
+	github.com/openstack-k8s-operators/ovn-operator/api v0.0.0-20261204124755-99d46090e3d7
+	github.com/openstack-k8s-operators/swift-operator/api v0.0.0-20261204124914-6b3feeba50c8
+	github.com/openstack-k8s-operators/telemetry-operator/api v0.0.0-20261204125741-d56e1f7b3b51
+	github.com/openstack-k8s-operators/test-operator/api v0.0.0-20261204124917-1e65a3888633
+	github.com/openstack-k8s-operators/watcher-operator/api v0.0.0-20261204124916-9ae4cb6a07e1
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/zap v1.28.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/api v0.33.13
-	k8s.io/apiextensions-apiserver v0.33.13
-	k8s.io/apimachinery v0.33.13
-	k8s.io/client-go v0.33.13
+	k8s.io/api v0.35.2
+	k8s.io/apiextensions-apiserver v0.35.2
+	k8s.io/apimachinery v0.35.2
+	k8s.io/client-go v0.35.2
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2
-	sigs.k8s.io/controller-runtime v0.21.0
+	sigs.k8s.io/controller-runtime v0.23.1
 )
 
 require (
@@ -68,8 +68,8 @@ require (
 	github.com/gabriel-vasile/mimetype v1.4.13 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-logr/zapr v1.3.0 // indirect
-	github.com/go-openapi/jsonpointer v0.21.1 // indirect
-	github.com/go-openapi/jsonreference v0.21.0 // indirect
+	github.com/go-openapi/jsonpointer v0.22.4 // indirect
+	github.com/go-openapi/jsonreference v0.21.4 // indirect
 	github.com/go-openapi/swag v0.25.4 // indirect
 	github.com/go-openapi/swag/cmdutils v0.25.4 // indirect
 	github.com/go-openapi/swag/conv v0.25.4 // indirect
@@ -85,10 +85,9 @@ require (
 	github.com/go-playground/locales v0.14.1 // indirect
 	github.com/go-playground/universal-translator v0.18.1 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
-	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/google/btree v1.1.3 // indirect
 	github.com/google/cel-go v0.30.0 // indirect
-	github.com/google/gnostic-models v0.7.0 // indirect
+	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20260402051712-545e8a4df936 // indirect
 	github.com/gophercloud/gophercloud/v2 v2.16.0 // indirect
@@ -101,14 +100,15 @@ require (
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/openstack-k8s-operators/lib-common/modules/openstack v0.6.1-0.20261127133425-40f6cd116a00 // indirect
-	github.com/prometheus/client_golang v1.22.0 // indirect
+	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
+	github.com/prometheus/client_golang v1.23.2 // indirect
 	github.com/prometheus/client_model v0.6.2 // indirect
-	github.com/prometheus/common v0.65.0 // indirect
-	github.com/prometheus/procfs v0.16.1 // indirect
+	github.com/prometheus/common v0.66.1 // indirect
+	github.com/prometheus/procfs v0.17.0 // indirect
 	github.com/rhobs/obo-prometheus-operator/pkg/apis/monitoring v0.77.1-rhobs1 // indirect
 	github.com/rhobs/observability-operator v1.0.0 // indirect
 	github.com/robfig/cron/v3 v3.0.1 // indirect
-	github.com/spf13/cobra v1.9.1 // indirect
+	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
@@ -137,44 +137,98 @@ require (
 	gomodules.xyz/jsonpatch/v2 v2.5.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260803160001-6ac0973c030d // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260803160001-6ac0973c030d // indirect
-	google.golang.org/grpc v1.83.1 // indirect
+	google.golang.org/grpc v1.83.2 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
-	gopkg.in/evanphx/json-patch.v4 v4.12.0 // indirect
+	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/apiserver v0.33.13 // indirect
-	k8s.io/component-base v0.33.13 // indirect
+	k8s.io/apiserver v0.35.2 // indirect
+	k8s.io/component-base v0.35.2 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
-	k8s.io/kube-openapi v0.0.0-20250902184714-7fc278399c7f // indirect
-	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.31.2 // indirect
-	sigs.k8s.io/gateway-api v1.2.1 // indirect
+	k8s.io/kube-openapi v0.0.0-20260127142750-a19766b6e2d4 // indirect
+	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.33.0 // indirect
+	sigs.k8s.io/gateway-api v1.5.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
-	sigs.k8s.io/structured-merge-diff/v4 v4.7.0 // indirect
+	sigs.k8s.io/structured-merge-diff/v6 v6.3.2 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
 
 replace github.com/openstack-k8s-operators/openstack-operator/api => ./api //allow-merging
 
-// mschuppert: map to latest commit from release-4.20 tag
+// mschuppert: map to the selected commit from release-4.22
 // must consistent within modules and service operators
-replace github.com/openshift/api => github.com/openshift/api v0.0.0-20260710141509-36dec0bfafe4 //allow-merging
+replace github.com/openshift/api => github.com/openshift/api v0.0.0-20261007145850-7e4a91f5566b //allow-merging
 
-replace k8s.io/apimachinery => k8s.io/apimachinery v0.33.13 //allow-merging
+replace k8s.io/apimachinery => k8s.io/apimachinery v0.35.1 //allow-merging
 
-replace k8s.io/api => k8s.io/api v0.33.13 //allow-merging
+replace k8s.io/api => k8s.io/api v0.35.1 //allow-merging
 
-replace k8s.io/apiserver => k8s.io/apiserver v0.33.13 //allow-merging
+replace k8s.io/apiserver => k8s.io/apiserver v0.35.1 //allow-merging
 
-replace k8s.io/client-go => k8s.io/client-go v0.33.13 //allow-merging
+replace k8s.io/client-go => k8s.io/client-go v0.35.1 //allow-merging
 
-replace k8s.io/apiextensions-apiserver => k8s.io/apiextensions-apiserver v0.33.13 //allow-merging
+replace k8s.io/apiextensions-apiserver => k8s.io/apiextensions-apiserver v0.35.1 //allow-merging
 
-replace k8s.io/cli-runtime => k8s.io/cli-runtime v0.33.13 //allow-merging
+replace k8s.io/cli-runtime => k8s.io/cli-runtime v0.35.1 //allow-merging
 
-replace k8s.io/code-generator => k8s.io/code-generator v0.33.13 //allow-merging
+replace k8s.io/code-generator => k8s.io/code-generator v0.35.1 //allow-merging
 
-replace k8s.io/component-base => k8s.io/component-base v0.33.13 //allow-merging
+replace k8s.io/component-base => k8s.io/component-base v0.35.1 //allow-merging
 
-replace k8s.io/kube-openapi => k8s.io/kube-openapi v0.0.0-20250627150254-e9823e99808e //allow-merging
+replace k8s.io/kube-openapi => k8s.io/kube-openapi v0.0.0-20260127142750-a19766b6e2d4 //allow-merging
 
 replace github.com/cert-manager/cmctl/v2 => github.com/cert-manager/cmctl/v2 v2.3.0 //allow-merging
+
+replace github.com/openstack-k8s-operators/lib-common/modules/ansible => github.com/abays/lib-common/modules/ansible v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/certmanager => github.com/abays/lib-common/modules/certmanager v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/common => github.com/abays/lib-common/modules/common v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/openstack => github.com/abays/lib-common/modules/openstack v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/storage => github.com/abays/lib-common/modules/storage v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/test => github.com/abays/lib-common/modules/test v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/lib-common/modules/users => github.com/abays/lib-common/modules/users v0.0.0-20261204120146-2cf458ffdb43
+
+replace github.com/openstack-k8s-operators/infra-operator/apis => github.com/abays/infra-operator/apis v0.0.0-20261204154302-b8620dd5643e
+
+replace github.com/openstack-k8s-operators/nova-operator/api => github.com/abays/nova-operator/api v0.0.0-20261204124713-9d8949dd52cf
+
+replace github.com/openstack-k8s-operators/mariadb-operator/api => github.com/abays/mariadb-operator/api v0.0.0-20261204125559-1dd469d7bb53
+
+replace github.com/openstack-k8s-operators/telemetry-operator/api => github.com/abays/telemetry-operator/api v0.0.0-20261204125741-d56e1f7b3b51
+
+replace github.com/openstack-k8s-operators/designate-operator/api => github.com/abays/designate-operator/api v0.0.0-20261204124746-c01e107671f6
+
+replace github.com/openstack-k8s-operators/octavia-operator/api => github.com/abays/octavia-operator/api v0.0.0-20261204124755-2c38c62090be
+
+replace github.com/openstack-k8s-operators/keystone-operator/api => github.com/abays/keystone-operator/api v0.0.0-20261204194717-f3ca43835ae8
+
+replace github.com/openstack-k8s-operators/heat-operator/api => github.com/abays/heat-operator/api v0.0.0-20261204124716-118d8e3af36f
+
+replace github.com/openstack-k8s-operators/ovn-operator/api => github.com/abays/ovn-operator/api v0.0.0-20261204124755-99d46090e3d7
+
+replace github.com/openstack-k8s-operators/cinder-operator/api => github.com/abays/cinder-operator/api v0.0.0-20261204124711-7203ab9d02f7
+
+replace github.com/openstack-k8s-operators/manila-operator/api => github.com/abays/manila-operator/api v0.0.0-20261204124752-085b4c89f562
+
+replace github.com/openstack-k8s-operators/barbican-operator/api => github.com/abays/barbican-operator/api v0.0.0-20261204124716-bee82813bd2a
+
+replace github.com/openstack-k8s-operators/ironic-operator/api => github.com/abays/ironic-operator/api v0.0.0-20261204124752-3fa9b099d06b
+
+replace github.com/openstack-k8s-operators/horizon-operator/api => github.com/abays/horizon-operator/api v0.0.0-20261204124719-1f7a7f636d1b
+
+replace github.com/openstack-k8s-operators/test-operator/api => github.com/abays/test-operator/api v0.0.0-20261204124917-1e65a3888633
+
+replace github.com/openstack-k8s-operators/neutron-operator/api => github.com/abays/neutron-operator/api v0.0.0-20261204124752-f0ed384697ba
+
+replace github.com/openstack-k8s-operators/swift-operator/api => github.com/abays/swift-operator/api v0.0.0-20261204124914-6b3feeba50c8
+
+replace github.com/openstack-k8s-operators/openstack-baremetal-operator/api => github.com/abays/openstack-baremetal-operator/api v0.0.0-20261204124912-f2660d6241cf
+
+replace github.com/openstack-k8s-operators/watcher-operator/api => github.com/abays/watcher-operator/api v0.0.0-20261204124916-9ae4cb6a07e1
+
+replace github.com/openstack-k8s-operators/glance-operator/api => github.com/abays/glance-operator/api v0.0.0-20261204124716-1c27f3094088
